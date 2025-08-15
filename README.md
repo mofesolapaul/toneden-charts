@@ -32,6 +32,24 @@ Two userscripts that enhance ToneDen's basic insights page with better UI and in
 
 The cleanup script runs automatically. For the analytics dashboard, click the floating "+" button, set your date range, and click "Load Data" to generate interactive charts.
 
+## 📸 Screenshots
+
+**Cleaned up UI:**
+![Original ToneDen Interface](screenshots/Screenshot%202025-08-15%20at%2012.13.11.png)
+
+**Tamper monkey interface:**
+![After Cleanup Script](screenshots/Screenshot%202025-08-15%20at%2012.20.33.png)
+
+### Enhanced Analytics Dashboard
+
+**Interactive Charts & Metrics:**
+![Interactive Charts](screenshots/Screenshot%202025-08-15%20at%2012.21.17.png)
+
+**Detailed Conversion Tracking:**
+![Geographic Analysis](screenshots/Screenshot%202025-08-15%20at%2012.23.16.png)
+
+![Conversion Tracking](screenshots/Screenshot%202025-08-15%20at%2012.23.42.png)
+
 ## 🌐 Browser Compatibility
 
 Works in Chrome, Firefox, Safari, and Edge with any userscript manager.

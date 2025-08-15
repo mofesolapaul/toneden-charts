@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ToneDen UI cleanup
 // @namespace    http://tampermonkey.net/
-// @version      2025-08-05
+// @version      2025-08-15
 // @description  Makes the ToneDen landing page insights page more compact, and surfaces the important conversions information first.
 // @author       Mofesola Banjo
 // @match        https://www.toneden.io/links/*/insights

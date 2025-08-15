@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         ToneDen Enhanced Insights
 // @namespace    http://tampermonkey.net/
-// @version      1.0
+// @version      2025-08-15
 // @description  Adds interactive charts to the ToneDen landing page insights screen
 // @author       Mofesola Banjo
 // @match        https://www.toneden.io/*/insights*
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=toneden.io
 // @grant        none
 // ==/UserScript==
 
